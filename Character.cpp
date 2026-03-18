@@ -1,4 +1,4 @@
-#include "Character.h"
+﻿#include "Character.h"
 #include <iostream>
 
 // // 필수 4번, 도전 2번
@@ -53,11 +53,11 @@ bool RunGameMenu(Character* player) {
         }
         break;
 
-		// 공격력 UP과 방어력 UP은 2배로 증가시키는 기능으로 비트 시프트 연산자 [<<] 또는 곱하기 [* 2] 를 활용하여 구현할 수 있습니다.
-		// 공격력 UP은 비트 시프트 연산자 [<<]를 활용하여 2배로 증가시키는 방법입니다.
-		// 방어력 UP은 곱하기 [* 2]를 활용하여 2배로 증가시키는 방법입니다.
-		// 둘 다 같은 결과를 출력하지만 최적화 면에서는 비트 시프트 연산자가 더 효율적이라고 알려져 있습니다. (컴파일러 최적화에 따라 다를 수 있음)
-		// 비트 시프트 연산자는 이진수에서 비트를 직접 옆으로 미는 방식입니다. 예를 들어, 5 (0000 0101)를 1비트 왼쪽으로 이동하면 10 (0000 1010)이 됩니다.
+        // 공격력 UP과 방어력 UP은 2배로 증가시키는 기능으로 비트 시프트 연산자 [<<] 또는 곱하기 [* 2] 를 활용하여 구현할 수 있습니다.
+        // 공격력 UP은 비트 시프트 연산자 [<<]를 활용하여 2배로 증가시키는 방법입니다.
+        // 방어력 UP은 곱하기 [* 2]를 활용하여 2배로 증가시키는 방법입니다.
+        // 둘 다 같은 결과를 출력하지만 최적화 면에서는 비트 시프트 연산자가 더 효율적이라고 알려져 있습니다. (컴파일러 최적화에 따라 다를 수 있음)
+        // 비트 시프트 연산자는 이진수에서 비트를 직접 옆으로 미는 방식입니다. 예를 들어, 5 (0000 0101)를 1비트 왼쪽으로 이동하면 10 (0000 1010)이 됩니다.
     case 3: // 공격력 UP (비트 시프트 연산자 << 활용)
         player->status[2] = player->status[2] << 1;
         std::cout << "[SYSTEM] 공격력이 2배로 증가했습니다! (현재: " << player->status[2] << ")" << std::endl;
@@ -70,10 +70,10 @@ bool RunGameMenu(Character* player) {
 
     case 5: // 현재 능력치 출력 (도전 기능 포함)
         std::cout << "\n======= [ 현재 캐릭터 정보 ] =======" << std::endl;
-        std::cout << "Level : " << player->level << std::endl;
-        std::cout << "HP    : " << player->status[0] << " | MP : " << player->status[1] << std::endl;
-        std::cout << "ATK   : " << player->status[2] << " | DEF: " << player->status[3] << std::endl;
-        std::cout << "남은 포션 - HP: " << player->hpPotion << "개, MP: " << player->mpPotion << "개" << std::endl;
+        std::cout << "Level : "         << player->level     << std::endl;
+        std::cout << "HP    : "         << player->status[0] << " | MP : " << player->status[1] << std::endl;
+        std::cout << "ATK   : "         << player->status[2] << " | DEF: " << player->status[3] << std::endl;
+        std::cout << "남은 포션 - HP: " << player->hpPotion  << "개, MP: " << player->mpPotion  << "개" << std::endl;
         break;
 
     case 6: // Level Up!

@@ -1,11 +1,11 @@
-#pragma once
+﻿#pragma once
 
 // 캐릭터 구조체 정의
 struct Character {
 	int status[4] = { 0, 0, 0, 0 };     // HP, MP, 공격력, 방어력
-	int hpPotion = 5;                   // HP 포션 개수
-	int mpPotion = 5;                   // MP 포션 개수
-	int level = 1;                      // 레벨 (도전 기능 1)
+	int hpPotion  = 5;                   // HP 포션 개수
+	int mpPotion  = 5;                   // MP 포션 개수
+	int level	  = 1;                      // 레벨 (도전 기능 1)
 };
 
 // 필수 4번, 도전 2번
